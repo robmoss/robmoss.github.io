@@ -9,5 +9,5 @@ Pygments==2.20.0
 pymdown-extensions==11.0.1
 PyYAML==6.0.3
 tomli==2.4.1
-zensical==0.1.0
-zensical-ui==0.0.41
+zensical==0.1.2
+zensical-ui==0.0.42
