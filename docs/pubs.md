@@ -25,9 +25,9 @@
 
 <ul class="publication-list">
 <li class="epi">
-  <a href="https://doi.org/10.64898/2026.07.08.26357577">Cost-effectiveness of respiratory syncytial virus vaccination for older adults: a modelling analysis</a><br/>
+  <a href="https://doi.org/10.1016/j.vaccine.2026.129467">Cost-effectiveness of respiratory syncytial virus vaccination for older adults: a modelling analysis</a><br/>
   <span class="author">Oliver VL<sup>&dagger;</sup>&#9993;, Carlin JB<sup>&dagger;</sup>, Wang Y<sup>&dagger;</sup>, Spirkoska V, Marcato A, Carville KS, <strong>Moss R</strong>, Price DJ, Campbell PT, McVernon J<sup>&dagger;</sup>, Carvalho N<sup>&dagger;</sup></span><br/>
-  <span class="journal"><strong>Vaccine</strong>, accepted.</span><br/>
+  <span class="journal"><strong>Vaccine</strong>, 98: 129467, 2026.</span><br/>
 </li>
 <li class="epi">
   <a href="https://doi.org/10.1371/journal.pcbi.1014946">A flexible agent-based modelling framework of multi-serotype pneumococcal carriage to evaluate vaccine strategies in large populations</a><br/>
