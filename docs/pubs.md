@@ -5,6 +5,11 @@
 
 <ul class="publication-list">
 <li class="epi">
+  <a href="https://doi.org/10.64898/2026.12.11.26370256">Dynamics and determinants of primaquine-induced methaemoglobinaemia in the radical cure of Plasmodium vivax malaria: a mathematical modelling study</a><br/>
+  <span class="author">Fadilah I&#9993;, Commons RJ, Pasaribu AP, Chu CS, Nelwan EJ, Nosten F, Sutanto I, Simpson JA, Thriemer K, Rajasekhar M, Day NPJ, Chau NH, <strong>Moss R</strong>, Taylor WRJ, Price RN, Baird JK, Watson JA&#9993;</span><br/>
+  <span class="journal"><em>Preprint</em>.</span><br/>
+</li>
+<li class="epi">
   <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7589286">XemaPred: A fast and scalable computational framework for real-time forecasting of eczema severity</a><br/>
   <span class="author">Le Floch P<sup>&dagger;</sup>, Duverdier A<sup>&dagger;</sup>, Oliviera S<sup>&dagger;</sup>, <strong>Moss R</strong>, Hurault G, Hameed T, Stalder JF, Saint Aroman M, Custovic A, Tanaka RJ&#9993;</span><br/>
   <span class="journal"><em>Preprint</em>.</span><br/>
